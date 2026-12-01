@@ -1,0 +1,230 @@
+/* =============================================
+   INFORMASI PAGE - STYLES
+   ============================================= */
+
+:root {
+    --navy-blue: #0A2D81; 
+    --dark-navy: #0f172a; 
+    --bright-blue: #3b82f6; 
+    --card-dark: #1e293b; 
+    --text-gray: #94a3b8;
+    --accent-cyan: #22d3ee;
+    --white: #ffffff;
+}
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Plus Jakarta Sans', sans-serif; 
+}
+
+body { 
+    background-color: var(--dark-navy); 
+    color: var(--white); 
+    line-height: 1.6; 
+    overflow-x: hidden; 
+}
+
+.bg-glow {
+    position: absolute; 
+    width: 600px; 
+    height: 600px;
+    background: radial-gradient(circle, rgba(34, 211, 238, 0.1) 0%, transparent 70%);
+    top: -150px; 
+    left: -150px; 
+    z-index: -1;
+}
+
+/* Contact Section */
+.content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: stretch;
+}
+
+.visual-side {
+    position: relative;
+    background: none;
+    height: auto;
+    min-height: 520px;
+    border-radius: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+    box-shadow: none;
+}
+
+.visual-side::after {
+    display: none;
+}
+
+.visual-side img {
+    width: auto;
+    max-width: 380px;
+    height: 100%;
+    max-height: 600px;
+    object-fit: cover;
+    border-radius: 200px 200px 30px 30px;
+    display: block;
+}
+
+@media (max-width: 992px) {
+    .visual-side {
+        min-height: 380px;
+    }
+    .visual-side img {
+        width: 100%;
+        max-width: none;
+        height: auto;
+        max-height: 420px;
+    }
+}
+/* removed duplicated visual-side background block and floating-icon (not used) */
+
+.info-side h1 { 
+    font-size: 3rem; 
+    font-weight: 800; 
+    margin-bottom: 25px; 
+    line-height: 1.1; 
+    letter-spacing: -1.5px; 
+}
+
+.info-side p.description { 
+    color: var(--text-gray); 
+    font-size: 1.1rem; 
+    margin-bottom: 45px; 
+    max-width: 500px; 
+}
+
+.contact-grid { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px; 
+}
+
+.contact-item {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 25px; 
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: 0.3s;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.contact-item:hover {
+    background: rgba(255, 255, 255, 0.07);
+    transform: translateY(-5px);
+    border-color: var(--bright-blue);
+}
+
+.icon-circle {
+    width: 45px; 
+    height: 45px; 
+    background: rgba(59, 130, 246, 0.2);
+    border-radius: 12px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    margin-bottom: 15px; 
+    color: var(--accent-cyan);
+}
+
+.contact-item h4 { 
+    font-size: 0.8rem; 
+    color: var(--accent-cyan); 
+    text-transform: uppercase; 
+    letter-spacing: 1px; 
+    margin-bottom: 8px; 
+}
+
+.contact-item p { 
+    font-size: 0.95rem; 
+    font-weight: 600; 
+    color: var(--white); 
+    word-break: break-word; 
+}
+
+/* Map Styling */
+#map { 
+    width: 100%; 
+    max-width: 700px;
+    height: 450px; 
+    border-radius: 20px; 
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3); 
+    margin: 40px auto;
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    z-index: 10; 
+}
+
+.map-section { 
+    margin-top: 70px; 
+}
+
+.map-title { 
+    font-size: 2rem; 
+    font-weight: 800; 
+    margin-bottom: 30px; 
+    text-align: center; 
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+    .content-wrapper { 
+        grid-template-columns: 1fr; 
+        gap: 40px; 
+    }
+    .visual-side { 
+        min-height: 380px; 
+    }
+    
+    header { 
+        padding: 15px 5%; 
+    }
+    
+    nav { 
+        display: none; 
+    }
+    
+    .contact-container {
+        padding: 60px 5%;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-container {
+        padding: 40px 5%;
+    }
+    
+    .content-wrapper {
+        gap: 30px;
+    }
+    
+    .info-side h1 {
+        font-size: 2rem;
+    }
+    
+    .info-side p.description {
+        font-size: 1rem;
+    }
+    
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .visual-side {
+        min-height: 300px;
+    }
+    
+    #map {
+        height: 350px;
+    }
+    
+    .map-title {
+        font-size: 1.5rem;
+    }
+}

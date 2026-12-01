@@ -1,0 +1,510 @@
+/* =============================================
+   SEKOLAH (DAFTAR SEKOLAH) - PAGE STYLES
+   ============================================= */
+
+/* Header */
+.page-header {
+    padding: 80px 8% 40px 8%;
+}
+
+.badge-page {
+    display: none;
+}
+
+.page-header h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    color: var(--text-gray);
+    font-size: 0.95rem;
+}
+
+/* Search & Filter Area */
+.search-area {
+    padding: 15px 8% 50px 8%;
+}
+
+.search-bar-inline {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 15px 25px;
+    border-radius: 15px;
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    align-items: center;
+}
+
+.search-bar-inline input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    padding: 10px 0px;
+    color: white;
+    outline: none;
+    font-size: 0.95rem;
+}
+
+.search-bar-inline input::placeholder {
+    color: var(--text-gray);
+}
+
+.btn-search {
+    background: var(--bright-blue);
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: 0.3s;
+}
+
+.btn-search:hover {
+    background: #2563eb;
+    transform: translateY(-2px);
+}
+
+/* Filter Area */
+.filter-area {
+    padding: 20px 8% 30px 8%;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.filter-label {
+    color: var(--text-gray);
+    font-size: 0.95rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.filter-container {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    flex: 1;
+    flex-wrap: wrap;
+}
+
+.filter-input {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    flex: 1;
+    min-width: 250px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.filter-input::placeholder {
+    color: var(--text-gray);
+}
+
+.filter-input:focus {
+    border-color: var(--bright-blue);
+}
+
+.filter-select {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    outline: none;
+    transition: 0.3s;
+    min-width: 200px;
+    cursor: pointer;
+}
+
+.filter-select option {
+    background: #0f172a;
+    color: white;
+}
+
+.filter-select:focus {
+    border-color: var(--bright-blue);
+}
+
+.filter-btn {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: var(--text-gray);
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--bright-blue);
+    color: white;
+    border-color: var(--bright-blue);
+}
+
+.btn-reset {
+    background: transparent;
+    border: 1px solid rgba(59, 130, 246, 0.5);
+    color: var(--bright-blue);
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 700;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-reset:hover {
+    background: rgba(59, 130, 246, 0.1);
+}
+
+.container {
+    padding: 0 8% 100px 8%;
+}
+
+.school-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.school-card {
+    background: rgba(30, 41, 59, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+}
+
+.school-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--bright-blue);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.image-placeholder {
+    height: 180px;
+    background: linear-gradient(45deg, #1e293b, #0f172a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.image-placeholder img.school-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.status-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--bright-blue);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 0.65rem;
+    font-weight: 800;
+}
+
+.star-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #fbbf24;
+    color: #78350f;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    z-index: 10;
+    box-shadow: 0 4px 12px rgba(251, 191, 36, 0.4);
+}
+
+.card-content {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-content h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.card-content p {
+    color: var(--text-gray);
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+    line-height: 1.5;
+    flex: 1;
+}
+
+.status-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 0px;
+}
+
+.status-text {
+    display: inline-block;
+    padding: 2px 0px 2px 0px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    line-height: 1;
+}
+
+.status-negeri {
+    color: #3b82f6;
+}
+
+.status-swasta {
+    color: #E25210;
+}
+
+.card-content h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+    margin-top: 2px;
+}
+
+.btn-detail {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: 0.3s;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin-top: auto;
+}
+
+.btn-detail:hover {
+    background: var(--white);
+    color: #000;
+}
+
+/* =============================================
+   PAGINATION STYLES
+   ============================================= */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse-glow {
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7);
+    }
+
+    50% {
+        box-shadow: 0 0 0 10px rgba(59, 130, 246, 0);
+    }
+}
+
+.pagination-wrapper {
+    margin-top: 60px;
+    padding: 40px 0;
+    border-top: 2px solid rgba(59, 130, 246, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    background: transparent;
+    border-radius: 0;
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.pagination-info {
+    font-size: 0.95rem;
+    color: var(--text-gray);
+    font-weight: 600;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    text-align: center;
+}
+
+.pagination-info b {
+    color: var(--accent-cyan);
+    font-weight: 800;
+    font-size: 1.1rem;
+}
+
+/* Hapus SEMUA text dari pagination Laravel */
+.pagination-container nav {
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+.pagination-container nav>div:first-child {
+    display: none !important;
+}
+
+.pagination-container nav p {
+    display: none !important;
+}
+
+/* Tampilkan hanya angka dan icon dengan font size normal */
+.pagination-container a,
+.pagination-container span.relative {
+    font-size: 0.95rem !important;
+}
+
+.pagination-container svg {
+    font-size: inherit !important;
+}
+
+/* Pastikan span di dalam tampil normal */
+.pagination-container span.relative span {
+    font-size: 0.95rem !important;
+}
+
+.pagination-container a span {
+    font-size: 0.95rem !important;
+}
+
+/* Penataan tombol halaman */
+.pagination-container nav div:last-child,
+.pagination-container .flex,
+.pagination-container .inline-flex {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;
+}
+
+/* Penataan tombol pagination individual */
+.pagination-container a,
+.pagination-container span.relative {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-width: 40px !important;
+    height: 40px !important;
+    border-radius: 8px !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    color: var(--text-gray) !important;
+    background: rgba(255, 255, 255, 0.03) !important;
+    transition: all 0.3s ease !important;
+}
+
+/* Halaman Aktif - hanya warna biru tanpa background */
+.pagination-container span[aria-current="page"] {
+    background: transparent !important;
+    color: var(--bright-blue) !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+    font-weight: 800 !important;
+    transform: scale(1);
+    animation: none;
+}
+
+.pagination-container span[aria-current="page"] span {
+    position: relative;
+    z-index: 1;
+}
+
+/* Hover Link dengan efek transition */
+.pagination-container a:hover {
+    border-color: var(--bright-blue) !important;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(34, 211, 238, 0.15)) !important;
+    color: var(--accent-cyan) !important;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.2) !important;
+}
+
+/* Tombol Panah (SVG) */
+.pagination-container svg {
+    width: 18px !important;
+    height: 18px !important;
+    stroke-width: 2.5;
+    color: inherit;
+    transition: transform 0.3s ease;
+}
+
+.pagination-container a:hover svg {
+    transform: translateX(2px);
+}
+
+.pagination-container a:first-child:hover svg {
+    transform: translateX(-2px);
+}
+
+/* Disabled state */
+.pagination-container span[aria-disabled="true"] {
+    opacity: 0.4 !important;
+    cursor: not-allowed !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .pagination-wrapper {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 0;
+        gap: 25px;
+    }
+
+    .pagination-container nav div:last-child {
+        justify-content: center !important;
+        flex-wrap: wrap;
+    }
+
+    .pagination-container a,
+    .pagination-container span.relative {
+        min-width: 40px !important;
+        height: 40px !important;
+        font-size: 0.85rem !important;
+    }
+}

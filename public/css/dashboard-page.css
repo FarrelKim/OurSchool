@@ -1,0 +1,200 @@
+/* =============================================
+   DASHBOARD - PUBLIC PAGE STYLES
+   ============================================= */
+
+.hero {
+    background: linear-gradient(180deg, var(--navy-blue) 0%, var(--dark-navy) 100%);
+    padding: 120px 8% 180px 8%;
+    position: relative;
+}
+
+.badge-welcome {
+    background: rgba(34, 211, 238, 0.15);
+    color: var(--accent-cyan);
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    display: inline-block;
+    margin-bottom: 25px;
+    border: 1px solid rgba(34, 211, 238, 0.3);
+}
+
+.hero h1 {
+    font-size: 4.2rem;
+    font-weight: 800;
+    max-width: 850px;
+    margin-bottom: 25px;
+    line-height: 1.05;
+    letter-spacing: -2px;
+}
+
+/* Search Box */
+.search-box {
+    background: rgba(30, 41, 59, 0.6);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 30px;
+    padding: 50px;
+    max-width: 1050px;
+    margin: -100px auto 100px auto;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+}
+
+.input-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.filter-label {
+    display: block;
+    margin-bottom: 12px;
+    font-weight: 700;
+    color: var(--text-gray);
+    font-size: 0.9rem;
+}
+
+select {
+    background: #0f172a;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 12px;
+    width: 100%;
+    outline: none;
+    transition: 0.3s;
+}
+
+.filter-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.jenjang-pills {
+    display: flex;
+    gap: 10px;
+}
+
+.jenjang-pills button {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: 0.3s;
+}
+
+.jenjang-pills button.active {
+    background: var(--bright-blue);
+    border-color: var(--bright-blue);
+}
+
+.btn-submit {
+    background: var(--white);
+    color: #000;
+    border: none;
+    padding: 15px 50px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background: var(--accent-cyan);
+    transform: translateY(-2px);
+}
+
+.info-section {
+    padding: 80px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 100px;
+    align-items: center;
+}
+
+.info-visual {
+    width: 420px;
+    height: 580px;
+    border-radius: 250px 250px 30px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 0;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(34, 211, 238, 0.1));
+}
+
+.info-content h2 {
+    font-size: 3rem;
+    margin-bottom: 25px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.info-label {
+    color: var(--bright-blue);
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.info-description {
+    color: var(--text-gray);
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.badges-label {
+    color: var(--white);
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.badges-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.badge {
+    background: rgba(59, 130, 246, 0.15);
+    border: 1.5px solid rgba(59, 130, 246, 0.4);
+    color: var(--white);
+    padding: 12px 20px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s;
+}
+
+.badge:hover {
+    background: rgba(59, 130, 246, 0.25);
+    border-color: rgba(59, 130, 246, 0.6);
+    transform: translateY(-2px);
+}
+
+.badge::before {
+    content: '✓';
+    color: var(--accent-cyan);
+    font-weight: 800;
+}
+
+.check-item span {
+    color: var(--accent-cyan);
+}

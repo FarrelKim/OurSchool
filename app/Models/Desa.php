@@ -1,0 +1,26 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Desa extends Model
+{
+    protected $table = 'desas';
+
+    protected $fillable = [
+        'kode',
+        'desa',
+        'kecamatan_id'
+    ];
+
+    public function kecamatan()
+    {
+        return $this->belongsTo(Kecamatan::class);
+    }
+
+    public function sekolahs()
+    {
+        return $this->hasMany(Sekolah::class);
+    }
+}
