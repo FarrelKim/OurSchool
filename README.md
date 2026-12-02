@@ -8,6 +8,18 @@ OURSCHOOL adalah platform informasi sekolah di Kota Semarang yang membantu siswa
 
 ![Tampilan beranda OURSCHOOL](screenshots/beranda.png)
 
+### Daftar Sekolah
+
+![Pencarian, filter, dan daftar sekolah](screenshots/daftar-sekolah.png)
+
+### Detail Sekolah
+
+![Profil sekolah, lokasi, fasilitas, dan galeri](screenshots/detail-sekolah.png)
+
+### Peta Sekolah
+
+![Peta interaktif dan filter lokasi sekolah](screenshots/peta-sekolah.png)
+
 ## Fitur
 
 - Pencarian dan penyaringan sekolah berdasarkan nama, kecamatan/kelurahan, dan jenjang.
