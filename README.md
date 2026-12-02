@@ -4,6 +4,8 @@ OURSCHOOL adalah platform informasi sekolah di Kota Semarang yang membantu siswa
 
 ## Tangkapan Layar
 
+Semua tangkapan layar berikut dibuat pada viewport desktop selebar 1440 piksel.
+
 ### Beranda
 
 ![Tampilan beranda OURSCHOOL](screenshots/beranda.png)
